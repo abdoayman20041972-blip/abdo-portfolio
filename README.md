@@ -1,1 +1,28 @@
-IyDYudio2K/ZhyDigJQg2YXYtNin2LHZiti52YogKNio2LHYqtmB2YjZhNmK2Ygg2KvYp9io2KopCgrZhdmI2YLYuSDYq9in2KjYqiDYudix2KjZiiBSVEwg2KjZhdi52LHYtiDYs9mK2YbZhdin2KbZijog2KjYt9mEINmF2YTYoSDYp9mE2LTYp9i02KnYjCDZgti12Kkg2YLYtdmK2LHYqdiMINmB2YTYqtix2Kkg2YXYqNmD2LHYqdiMCtmF2LTYp9ix2YrYuSDZhdmF2YrYstipINio2YXZhNihINin2YTYtNin2LTYqdiMINir2YUg2LTYqNmD2Kkg2KfZhNmF2LTYp9ix2YrYuSDYp9mE2YAxMi4g2YTYpyDZhdiq2KzYsSDZiNmE2Kcg2K3Ys9in2KjYp9iqINmI2YTYpyDZhtmF2YjYsNisINmK2K7YstmGINio2YrYp9mG2KfYqi4KCiMjINin2YTYqNmG2YrYqQotIGBwcm9qZWN0cy5qc29uYCDigJQg2KfZhNmF2LXYr9ixINin2YTZiNit2YrYryDZhNio2YrYp9mG2KfYqiDYp9mE2YXYtNin2LHZiti5INin2YTZgDEyLgotIGB0b29scy9idWlsZC5weWAg4oCUINmK2YjZhNmR2K8gYGluZGV4Lmh0bWxgINmI2KPYutmE2YHYqSBXZWJQICg4MDAg2YgxNjAwKSDZhdmGIGBwcm9qZWN0cy5qc29uYC4KICDYp9mE2YXYrdiq2YjZiSDYp9mE2KPYs9in2LPZiiDZg9mE2Ycg2YHZiiBIVE1MINmI2YrYudmF2YQg2KjZhNinIEphdmFTY3JpcHQuCi0gYGluZGV4Lmh0bWxgIC8gYHN0eWxlcy5jc3NgIC8gYGFwcC5qc2Ag4oCUINin2YTZhtin2KrYrCDYp9mE2KzYp9mH2LIg2YTZhNmG2LTYsSAoSlMg2YTZhNmB2YTYqtix2Kkg2YjYp9mE2KjYrdirINmB2YLYtykuCi0gYGFzc2V0cy9jb3ZlcnMvKi53ZWJwYCDigJQg2LrZhNin2YEg2KrYrNix2YrYr9mKINmF2YjZhNivINmF2K3ZhNmK2YvYpyDZhNmD2YQg2YXYtNix2YjYuSAo2YTYpyDZhNmC2LfYp9iqINmI2YTYpyDYo9i02K7Yp9i1KS4KLSBgX2hlYWRlcnNgIOKAlCDZg9in2LQg2LfZiNmK2YQg2YTZhNij2LXZiNmEINmI2YPYp9i0INmC2LXZitixINmE2YTYtdmB2K3YqS4KCiMjINil2LnYp9iv2Kkg2KfZhNio2YbYp9ihINio2LnYryDYqti52K/ZitmEINin2YTYqNmK2KfZhtin2KoKYGBgYmFzaApweXRob24zIHRvb2xzL2J1aWxkLnB5CmBgYArZitiq2LfZhNioIFB5dGhvbiAzINmI2YXZg9iq2KjYqSBQaWxsb3cuINi52K/ZkdmEIGBwcm9qZWN0cy5qc29uYCDZgdmC2LfYjCDZhNinINiq2LnYr9mR2YQgYGluZGV4Lmh0bWxgINmK2K/ZiNmK2YvYpy4KCiMjINin2YTZhti02LEg2LnZhNmJIENsb3VkZmxhcmUgUGFnZXMgKNmE2YUg2YrZj9mG2LTYsSDYqNi52K8pCjEuINin2LHZgdi5INmF2KzZhNivIGBhYmRvLXBvcnRmb2xpb2Ag2YPZhdinINmH2YggKERpcmVjdCBVcGxvYWQpINij2Ygg2KfYsdio2LfZhyDYqNmF2LPYqtmI2K/YuS4KMi4g2YTYpyDYo9mF2LEg2KjZhtin2KEg2YjZhNinINmF2KzZhNivINil2K7Ysdin2Kwg2K7Yp9i1OiDYp9mE2KzYsNixINmH2Ygg2YXYrNmE2K8g2KfZhNmG2LTYsS4KMy4g2KjYudivINin2YTZhti02LE6INit2K/ZkdirIGBjYW5vbmljYWxgINmIYG9nOmltYWdlYCDZgdmKIGB0b29scy9idWlsZC5weWAg2KjYp9mE2LHYp9io2Lcg2KfZhNit2Yog2KvZhSDYo9i52K8g2KfZhNio2YbYp9ihLgoKIyMg2K3Yr9mI2K8g2YXYudix2YjZgdipCi0g2KfZhNij2LrZhNmB2Kkg2LHYs9mI2YXYp9iqINiq2KzYsdmK2K/ZitipINmE2Kcg2YTZgti32KfYqiDYtNin2LTYqSDYrdmC2YrZgtmK2KnYmyDYp9iz2KrYqNiv2KfZhNmH2Kcg2KjZhNmC2LfYp9iqINmB2LnZhNmK2Kkg2K7Yt9mI2Kkg2KrYtdmF2YrZhSDZhNin2K3ZgtipLgotIEFWSUYg2LrZitixINmF2YjZhNivINmF2K3ZhNmK2YvYpyAo2YTYpyDYpdi22KfZgdipIFBpbGxvdyBBVklGKdibIFdlYlAg2YXYqtis2KfZiNioIDgwMC8xNjAwINmH2Ygg2KfZhNmF2LPYqtiu2K/ZhS4KLSDZhNinINio2YrYp9mG2KfYqiDYp9iq2LXYp9mEINiu2KfYtdip2Jsg2KfZhNix2YjYp9io2Lcg2KfZhNit2YLZitmC2YrYqSDZgdmC2Lc6IEZveE5vdiDZiFRhbGx5INmIR2l0SHViLgo=
+# عبده — مشاريعي (برتفوليو ثابت)
+
+موقع ثابت عربي RTL بمعرض سينمائي: بطل ملء الشاشة، قصة قصيرة، فلترة مبكرة،
+مشاريع مميزة بملء الشاشة، ثم شبكة المشاريع الـ12. لا متجر ولا حسابات ولا نموذج يخزن بيانات.
+
+## البنية
+- `projects.json` — المصدر الوحيد لبيانات المشاريع الـ12.
+- `tools/build.py` — يولّد `index.html` وأغلفة WebP (800 و1600) من `projects.json`.
+  المحتوى الأساسي كله في HTML ويعمل بلا JavaScript.
+- `index.html` / `styles.css` / `app.js` — الناتج الجاهز للنشر (JS للفلترة والبحث فقط).
+- `assets/covers/*.webp` — غلاف تجريدي مولد محليًا لكل مشروع (لا لقطات ولا أشخاص).
+- `_headers` — كاش طويل للأصول وكاش قصير للصفحة.
+
+## إعادة البناء بعد تعديل البيانات
+```bash
+python3 tools/build.py
+```
+يتطلب Python 3 ومكتبة Pillow. عدّل `projects.json` فقط، لا تعدّل `index.html` يدويًا.
+
+## النشر على Cloudflare Pages (لم يُنشر بعد)
+1. ارفع مجلد `abdo-portfolio` كما هو (Direct Upload) أو اربطه بمستودع.
+2. لا أمر بناء ولا مجلد إخراج خاص: الجذر هو مجلد النشر.
+3. بعد النشر: حدّث `canonical` و`og:image` في `tools/build.py` بالرابط الحي ثم أعد البناء.
+
+## حدود معروفة
+- الأغلفة رسومات تجريدية لا لقطات شاشة حقيقية؛ استبدالها بلقطات فعلية خطوة تصميم لاحقة.
+- AVIF غير مولد محليًا (لا إضافة Pillow AVIF)؛ WebP متجاوب 800/1600 هو المستخدم.
+- لا بيانات اتصال خاصة؛ الروابط الحقيقية فقط: FoxNov وTally وGitHub.

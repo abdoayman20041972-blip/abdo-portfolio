@@ -1,1 +1,8 @@
-L2Fzc2V0cy8qCiAgQ2FjaGUtQ29udHJvbDogcHVibGljLCBtYXgtYWdlPTMxNTM2MDAwLCBpbW11dGFibGUKLyouY3NzCiAgQ2FjaGUtQ29udHJvbDogcHVibGljLCBtYXgtYWdlPTg2NDAwCi8qLmpzCiAgQ2FjaGUtQ29udHJvbDogcHVibGljLCBtYXgtYWdlPTg2NDAwCi8KICBDYWNoZS1Db250cm9sOiBwdWJsaWMsIG1heC1hZ2U9MzYwMAo=
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/*.css
+  Cache-Control: public, max-age=86400
+/*.js
+  Cache-Control: public, max-age=86400
+/
+  Cache-Control: public, max-age=3600
