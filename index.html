@@ -125,8 +125,8 @@ h3.title{font-size:1.28rem;margin:0 0 6px;font-weight:900}
 .card .art{min-height:128px}.card .art::after{font-size:6.5rem;top:-16px}
 .card h3{font-size:1.12rem;margin:14px 0 4px;font-weight:900}
 .card .what{font-size:.97rem}
-.card .solves{margin:12px 0 0;color:var(--ink2);font-size:.95rem}
-.card .solves b{color:var(--amber)}
+.card .inside{margin:12px 0 0;color:var(--ink2);font-size:.95rem}
+.card .inside b{color:var(--amber)}
 .card .highlights{font-size:.93rem}
 .card .status{margin-top:auto;padding-top:12px;font-size:.92rem}
 .card[hidden]{display:none}
@@ -204,6 +204,28 @@ footer h2{color:#fff}footer p{max-width:42rem}
  .point{padding:10px 12px}
  .point b{font-size:.94rem}.point span{font-size:.82rem}
 }
+/* inside-the-app scenes */
+.scene{margin-top:16px;background:linear-gradient(180deg,#fff,#fff8ea);border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:inset 0 1px 0 #fff}
+.scene-bar{display:flex;align-items:center;gap:6px;margin-bottom:12px}
+.scene-bar i{width:9px;height:9px;border-radius:50%;background:#e7ddcb}
+.scene-bar b{margin-inline-start:6px;font-size:.85rem;color:var(--ink2)}
+.ui-row{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:9px 12px;margin-top:8px;font-size:.88rem;font-weight:700;color:var(--ink2)}
+.ui-row .pill{background:var(--amber-soft);color:#92400e;border-radius:999px;padding:2px 10px;font-size:.76rem;font-weight:900;white-space:nowrap}
+.ui-row .pill.ok{background:#dcfce7;color:#166534}.ui-row .pill.no{background:#fee2e2;color:#991b1b}
+.ui-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.ui-cell{border-radius:13px;min-height:58px;padding:9px;color:#fff;font-weight:900;font-size:.8rem;display:flex;align-items:flex-end}
+.wave{display:flex;align-items:center;gap:3px;height:52px;margin-top:8px}
+.wave i{flex:1;background:linear-gradient(180deg,var(--amber2),var(--amber));border-radius:99px;min-height:8px}
+.reader{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin-top:8px;color:var(--ink2);font-size:.93rem;line-height:1.9}
+.reader b{color:var(--ink)}
+.chat{display:grid;gap:8px;margin-top:8px}
+.bubble{max-width:86%;border-radius:16px;padding:9px 13px;font-size:.88rem;font-weight:700}
+.bubble.a{background:#eef2ff;color:#312e81;justify-self:start}
+.bubble.b{background:#dcfce7;color:#14532d;justify-self:end}
+.mic{width:74px;height:74px;border-radius:50%;margin:10px auto 4px;display:grid;place-items:center;font-size:2rem;color:#fff;background:radial-gradient(circle at 35% 30%,#22d3ee,#0369a1);box-shadow:0 14px 30px #0369a155}
+.play{aspect-ratio:16/8;border-radius:15px;margin-top:8px;display:grid;place-items:center;color:#fff;font-size:2.2rem;background:linear-gradient(140deg,#d97706,#451a03)}
+.inside{margin:14px 0 0;color:var(--ink2)}
+.inside b{color:var(--amber)}
 </style>
 </head>
 <body>
@@ -223,7 +245,7 @@ footer h2{color:#fff}footer p{max-width:42rem}
    <div>
     <span class="eyebrow"><i></i> تطبيقات ومواقع عربية · صوت · ترجمة · محتوى مدقق</span>
     <h1>أبني منتجات عربية <span class="hl">تُستخدم كل يوم</span>، وتُراجع بلا مجاملة.</h1>
-    <p class="lead">أنا عبده. أبني تطبيقات أندرويد ومواقع عربية من اليمين لليسار، وأعمل على الصوت المصري والترجمة الطويلة والمحتوى المدقق. كل مشروع هنا مشروح: إيه هو، بيحل إيه، أهم ما فيه، وحالته الصادقة — منشورًا كان أو قيد التطوير أو خاصًا.</p>
+    <p class="lead">أنا عبده. أبني تطبيقات أندرويد ومواقع عربية من اليمين لليسار، وأعمل على الصوت المصري والترجمة الطويلة والمحتوى المدقق. كل مشروع هنا معروض من جواه بصوره وحاجاته، مع أهم ما فيه وحالته الصادقة — منشورًا كان أو قيد التطوير أو خاصًا.</p>
     <div class="hero-actions">
      <a class="btn primary" href="#featured">المشاريع المميزة ↓</a>
      <a class="btn ghost" href="#method">طريقة العمل</a>
@@ -276,7 +298,7 @@ footer h2{color:#fff}footer p{max-width:42rem}
    <div class="sec-head reveal">
     <span class="kicker">مشاريع مميزة</span>
     <h2>أربعة مشاريع تحكي الشغل كله</h2>
-    <p>كل مشروع قسم شارح: إيه هو، والمشكلة اللي بيحلها، والحل، وأهم ما فيه، وحالته الآن.</p>
+    <p>كل مشروع معروض من جواه: شاشاته وحاجاته، وإيه هو، وأهم ما فيه، وحالته الآن.</p>
    </div>
    <div class="feat">
 
@@ -285,10 +307,12 @@ footer h2{color:#fff}footer p{max-width:42rem}
      <div class="meta"><span class="tag">ويب</span><span class="tag live">منشور على مراحل</span></div>
      <h3 class="title">Tally — حسابات محل لا تقف بانقطاع النت</h3>
      <p class="what">تطبيق ويب عربي يعمل أولًا دون اتصال لإدارة محل فراخ صغير: حسابات وصلاحيات، أصناف وأسعار وعملاء، بيع ومرتجعات، مشتريات ومصروفات، تقارير ومخزون، ونسخ احتياطي آلي.</p>
-     <div class="qa">
-      <div><b>بيحل إيه؟</b><p>محل صغير يحتاج بيعًا سريعًا وحسابات دقيقة، والاتصال لا يمكن الاعتماد عليه طوال اليوم.</p></div>
-      <div><b>الحل</b><p>عمل دون اتصال مع مزامنة لاحقة، ومراجعة للعمليات، وصلاحيات كاشير، ونشر على مراحل بترتيب صارم: قاعدة البيانات ثم المزامنة ثم الواجهة.</p></div>
-     </div>
+     <div class="scene" aria-hidden="true"><div class="scene-bar"><i></i><i></i><i></i><b>من داخل Tally · نقطة البيع</b></div>
+<div class="ui-grid"><div class="ui-cell t1">بيع</div><div class="ui-cell t2">مرتجع</div><div class="ui-cell t3">مخزون</div></div>
+<div class="ui-row"><span>فاتورة اليوم</span><span class="pill ok">محفوظة دون اتصال</span></div>
+<div class="ui-row"><span>صلاحية الكاشير</span><span class="pill">مراجعة عمليات</span></div>
+<div class="ui-row"><span>النسخ الاحتياطي</span><span class="pill ok">آلي</span></div></div>
+<p class="inside"><b>من جواه:</b> شاشة بيع سريعة، أصناف وأسعار وعملاء، مشتريات ومصروفات وهالك، وتقارير ومخزون — وكل عملية تُراجع قبل ما تثبت.</p>
      <ul class="highlights"><li>بيع ومرتجعات وتعديلات</li><li>صلاحيات كاشير ومراجعة عمليات</li><li>مشتريات ومصروفات وهالك</li><li>تقارير ومخزون ونسخ احتياطي</li></ul>
      <p class="status"><b>الحالة:</b> المرحلتان 1 و2 منشورتان؛ بقية المراحل في مراجعات ونشر مشروط بفحوصها. التقنيات: PWA وPowerSync وSupabase وPostgreSQL.</p>
     </article>
@@ -298,10 +322,11 @@ footer h2{color:#fff}footer p{max-width:42rem}
      <div class="meta"><span class="tag">ويب · ترجمة</span><span class="tag live">حي على الإنترنت</span></div>
      <h3 class="title">FoxNov — موقع ترجمة، لا عدّ فصول</h3>
      <p class="what">FoxNov مشروع موقع لترجمة الروايات الطويلة إلى العربية وقراءتها براحة على الموبايل. قيمته في تجربة القراءة العربية نفسها: نص مترجم بعناية، وقاموس مصطلحات موحد يحفظ اتساق الأسماء والتقنيات عبر العمل كله، ونشر على دفعات يُفحص وصوله الحي قبل ادعائه.</p>
-     <div class="qa">
-      <div><b>بيحل إيه؟</b><p>الروايات المترجمة طويلة، وقراءتها على الموبايل تتعب العين حين تُعرض كجدران نص، واختلاف ترجمة الاسم الواحد يشتت القارئ.</p></div>
-      <div><b>الحل</b><p>قارئ عربي خفيف بفقرات قصيرة مريحة وتنقل ثابت الاتجاه، وترجمة تمر ببوابات جودة وقاموس موحد، مع مفضلة وتعليقات وتسجيل دخول وتحميل للقراءة دون اتصال.</p></div>
-     </div>
+     <div class="scene" aria-hidden="true"><div class="scene-bar"><i></i><i></i><i></i><b>من داخل FoxNov · القارئ</b></div>
+<div class="reader"><b>فصل جديد</b><br>فقرات قصيرة مريحة للعين، وأسماء ومصطلحات ثابتة من قاموس موحد، وتنقل واضح للفصل التالي.</div>
+<div class="ui-row"><span>المفضلة والتعليقات</span><span class="pill">حساب قارئ</span></div>
+<div class="ui-row"><span>التحميل للقراءة دون اتصال</span><span class="pill ok">متاح</span></div></div>
+<p class="inside"><b>من جواه:</b> مكتبة روايات مترجمة، قارئ موبايل للنصوص الطويلة، وبوابات جودة وفحص وصول حي قبل ما أي دفعة تتقال إنها نزلت.</p>
      <ul class="highlights"><li>قارئ موبايل مصمم للنصوص الطويلة</li><li>قاموس مصطلحات موحد عبر الرواية</li><li>نشر على دفعات وفحص وصول حي</li><li>مفضلة وتعليقات وتحميل دون اتصال</li></ul>
      <p class="status"><b>الحالة:</b> حي على الإنترنت، والترجمة والنشر مستمران على دفعات مدققة. التقنيات: Cloudflare Pages وWorkers وD1.</p>
     </article>
@@ -311,10 +336,11 @@ footer h2{color:#fff}footer p{max-width:42rem}
      <div class="meta"><span class="tag">صوت وذكاء اصطناعي</span><span class="tag private">مشروع خاص</span></div>
      <h3 class="title">ترجمان — صوت باللهجة المصرية</h3>
      <p class="what">تطبيق صوت باللهجة المصرية: توليد كلام بصوت VoiceTut، ونسخ صوتي بنماذج Whisper وGroq، مع اختيار يدوي واضح لمحرك النسخ وبنية خدمات على Hugging Face.</p>
-     <div class="qa">
-      <div><b>بيحل إيه؟</b><p>الأدوات الصوتية العامة لا تتكلم ولا تسمع بالمصرية كما ينبغي، والتبديل التلقائي بين المحركات يربك المستخدم.</p></div>
-      <div><b>الحل</b><p>محركات متخصصة خلف واجهة واحدة، واختيار يدوي للمحرك بلا حلقات تحقق تلقائية، وخدمات منفصلة لكل مهمة.</p></div>
-     </div>
+     <div class="scene" aria-hidden="true"><div class="scene-bar"><i></i><i></i><i></i><b>من داخل ترجمان · الصوت</b></div>
+<div class="wave"><i style="height:30%"></i><i style="height:65%"></i><i style="height:45%"></i><i style="height:90%"></i><i style="height:55%"></i><i style="height:100%"></i><i style="height:40%"></i><i style="height:75%"></i><i style="height:35%"></i><i style="height:60%"></i></div>
+<div class="ui-row"><span>توليد كلام بالمصرية</span><span class="pill">VoiceTut</span></div>
+<div class="ui-row"><span>محرك النسخ</span><span class="pill">اختيار يدوي</span></div></div>
+<p class="inside"><b>من جواه:</b> زر يسمع وزر يتكلم، محركات متخصصة خلف واجهة واحدة، وخدمات منفصلة لكل مهمة على Hugging Face.</p>
      <ul class="highlights"><li>توليد كلام بالمصرية</li><li>نسخ صوتي عربي</li><li>اختيار يدوي للمحرك</li><li>خدمات Hugging Face منفصلة</li></ul>
      <p class="status"><b>الحالة:</b> الإصدار 2.0.1؛ الحكم النهائي على الصوت داخل التطبيق ما زال منتظرًا. لا رابط علني.</p>
     </article>
@@ -324,10 +350,10 @@ footer h2{color:#fff}footer p{max-width:42rem}
      <div class="meta"><span class="tag">تطبيقات</span><span class="tag dev">قيد التطوير</span></div>
      <h3 class="title">Sōd — وكلاء يعملون معًا بأدوار واضحة</h3>
      <p class="what">تطبيق أندرويد لغرفة جماعية يعمل فيها أكثر من وكيل ذكاء اصطناعي على حسابات المستخدم نفسه، مع خزنة حسابات وأعضاء موحدين وأدوار منسقة.</p>
-     <div class="qa">
-      <div><b>بيحل إيه؟</b><p>العمل مع أكثر من وكيل يتشتت بين تطبيقات وحسابات، بلا غرفة واحدة ولا أدوار واضحة.</p></div>
-      <div><b>الحل</b><p>غرفة واحدة بأدوار ثابتة ومنسق، وخزنة حسابات، ومراجعات صارمة قبل كل دمج.</p></div>
-     </div>
+     <div class="scene" aria-hidden="true"><div class="scene-bar"><i></i><i></i><i></i><b>من داخل Sōd · غرفة الوكلاء</b></div>
+<div class="chat"><span class="bubble a">المنسق: وزّعت المهام على الأدوار</span><span class="bubble b">وكيل: خلصت جزئي وبعته للمراجعة</span><span class="bubble a">المراجع: ملحوظة واحدة قبل الدمج</span></div>
+<div class="ui-row"><span>خزنة الحسابات</span><span class="pill ok">على حساباتك</span></div></div>
+<p class="inside"><b>من جواه:</b> غرفة واحدة فيها وكلاء بأدوار ثابتة ومنسق وأعضاء موحدون، ومراجعة صارمة قبل كل دمج.</p>
      <ul class="highlights"><li>غرفة وكلاء جماعية</li><li>أدوار ومنسق</li><li>خزنة حسابات</li><li>أعضاء موحدون</li></ul>
      <p class="status"><b>الحالة:</b> قيد التطوير، وبقية الشروط مفتوحة بصراحة قبل أي إطلاق. لا رابط علني.</p>
     </article>
@@ -341,7 +367,7 @@ footer h2{color:#fff}footer p{max-width:42rem}
    <div class="sec-head reveal">
     <span class="kicker">كل المشاريع</span>
     <h2>اثنا عشر مشروعًا، كل واحد بحكايته</h2>
-    <p>ابحث أو صفِّ حسب المجال. كل بطاقة تقول إيه المشروع، وبيحل إيه، وأهم ما فيه، وحالته.</p>
+    <p>ابحث أو صفِّ حسب المجال. كل بطاقة تعرض المشروع من جواه: شاشاته وحاجاته وحالته.</p>
    </div>
    <div class="tools">
     <label class="sr-only" for="q">ابحث في المشاريع</label>
@@ -399,73 +425,89 @@ footer h2{color:#fff}footer p{max-width:42rem}
 const PROJECTS=[
  {name:"Tally",cat:"web",g:"g-teal",glyph:"T",label:"إدارة محل بلا إنترنت",tag:"ويب",state:"منشور على مراحل",stateClass:"live",
   what:"تطبيق ويب عربي يعمل أولًا دون اتصال لإدارة محل فراخ صغير: بيع ومرتجعات ومشتريات ومصروفات وتقارير ومخزون ونسخ احتياطي.",
-  solves:"حسابات محل دقيقة لا تقف بانقطاع الاتصال، مع صلاحيات كاشير ومراجعة عمليات.",
+  inside:"شاشة بيع وأصناف وعملاء وتقارير ومخزون، وكل عملية تُراجع قبل ما تثبت.",
   highlights:["بيع ومرتجعات وتعديلات","صلاحيات ومراجعة","تقارير ومخزون ونسخ احتياطي"],
   status:"المرحلتان 1 و2 منشورتان؛ البقية بمراجعات ونشر مشروط."},
  {name:"FoxNov",cat:"web content",g:"g-amber",glyph:"ف",label:"موقع ترجمة روايات",tag:"ويب · ترجمة",state:"حي على الإنترنت",stateClass:"live",
   what:"موقع ترجمة روايات طويلة إلى العربية وقراءتها براحة على الموبايل، بقاموس مصطلحات موحد وبوابات جودة قبل النشر.",
-  solves:"قراءة عربية مريحة للنصوص الطويلة، واتساق أسماء ومصطلحات لا يشتت القارئ.",
+  inside:"مكتبة روايات وقارئ مريح وقاموس موحد وبوابات جودة قبل النشر.",
   highlights:["قارئ موبايل للنصوص الطويلة","قاموس موحد وبوابات جودة","مفضلة وتعليقات وتحميل دون اتصال"],
   status:"حي، والترجمة والنشر على دفعات مدققة مع فحص وصول حي."},
  {name:"ترجمان",cat:"voice apps",g:"g-violet",glyph:"ت",label:"صوت مصري يقرأ ويفهم",tag:"صوت وذكاء اصطناعي",state:"مشروع خاص",stateClass:"private",
   what:"تطبيق صوت باللهجة المصرية: توليد كلام ونسخ صوتي بمحركات متخصصة واختيار يدوي واضح للمحرك.",
-  solves:"أدوات صوتية تتكلم وتسمع بالمصرية، بلا تبديل تلقائي مربك بين المحركات.",
+  inside:"موجة صوت حية، توليد ونسخ بالمصرية، واختيار يدوي للمحرك.",
   highlights:["توليد كلام بالمصرية","نسخ صوتي عربي","خدمات منفصلة لكل مهمة"],
   status:"الإصدار 2.0.1؛ الحكم النهائي على الصوت داخل التطبيق منتظر."},
  {name:"Sōd",cat:"apps voice",g:"g-navy",glyph:"S",label:"غرفة وكلاء بأدوار واضحة",tag:"تطبيقات",state:"قيد التطوير",stateClass:"dev",
   what:"تطبيق أندرويد لغرفة جماعية يعمل فيها أكثر من وكيل ذكاء اصطناعي على حسابات المستخدم نفسه.",
-  solves:"تشتت الوكلاء بين تطبيقات وحسابات، بغرفة واحدة وأدوار ثابتة ومنسق وخزنة حسابات.",
+  inside:"غرفة وكلاء بأدوار ومنسق وخزنة حسابات على حسابات المستخدم.",
   highlights:["غرفة وكلاء جماعية","أدوار ومنسق","خزنة حسابات وأعضاء موحدون"],
   status:"قيد التطوير، وبقية الشروط مفتوحة بصراحة."},
  {name:"مسلم",cat:"apps content",g:"g-green",glyph:"م",label:"محتوى لا يُنشر إلا بعد بواباته",tag:"تطبيقات · محتوى",state:"قيد التطوير",stateClass:"dev",
   what:"تطبيق إسلامي بمحتوى موثق المصدر، تُراجع فيه النصوص والأحاديث ودرجاتها قبل النشر.",
-  solves:"نشر المحتوى الديني بلا مصدر أو درجة أو مراجعة، ببوابات حقوق ومراجعة وتدقيق صريحة.",
+  inside:"نصوص بمصادرها ودرجاتها، وبوابات حقوق ومراجعة قبل أي نشر.",
   highlights:["تدقيق أحاديث ودرجاتها","بوابات حقوق ومراجعة","تنبيه واضح لغير المراجَع"],
   status:"محتوى مجمع موقوف حتى قرار صريح بشأن بوابات النشر."},
  {name:"Hakaya",cat:"apps",g:"g-rose",glyph:"ح",label:"حكايات بواجهة عربية سليمة",tag:"تطبيقات",state:"قيد التطوير",stateClass:"dev",
   what:"تطبيق حكايات ومحادثة تُصلح فيه مشكلات الاتجاه العربي في الإعدادات والدرج والعناوين إصلاحًا جذريًا.",
-  solves:"انكسار اتجاه الواجهات العربية عند أول درج أو إعداد، بحزم إصلاح موثقة تُراجع على أحدث نسخة.",
+  inside:"حكايات ومحادثة بإعدادات ودرج عربي سليم الاتجاه.",
   highlights:["واجهة عربية RTL","إصلاح إعدادات ودرج","حزم إصلاح موثقة"],
   status:"حزم إصلاح جاهزة وتنتظر التطبيق والفحص على جهاز."},
  {name:"وكيل",cat:"apps voice",g:"g-slate",glyph:"و",label:"أتمتة أندرويد بحدود",tag:"تطبيقات",state:"خاص وقيد التطوير",stateClass:"private",
   what:"تطبيق أندرويد خاص للأتمتة عبر خدمة إمكانية الوصول وخادم محلي، للقراءة فقط افتراضيًا.",
-  solves:"خطر وكيل يلمس الشاشة بلا حدود قرب المال، بحظر إلزامي للبنوك والدفع والمحافظ وتأكيد قبل الفعل.",
+  inside:"قراءة فقط افتراضيًا، وحظر بنوك ودفع، وتأكيد قبل أي فعل.",
   highlights:["قراءة فقط افتراضيًا","حظر بنوك ودفع ومحافظ","تأكيد قبل الأفعال"],
   status:"قوائم إصلاح أمنية تنتظر قرار الإرسال."},
  {name:"المساعد الشخصي",cat:"apps voice",g:"g-cyan",glyph:"ص",label:"افتح تطبيقاتك بصوتك",tag:"تطبيقات · صوت",state:"قيد التطوير",stateClass:"dev",
   what:"تطبيق عربي يفتح التطبيقات بأمر صوتي أو مكتوب، بميكروفون مركزي وسجل وأدوات محلية لا تغادر الجهاز.",
-  solves:"مساعدون يطلبون حسابات وسحابة لأبسط أمر، بأمر واحد واضح وبيانات على جهازك.",
+  inside:"ميكروفون مركزي يفتح التطبيقات، وسجل وأدوات على الجهاز.",
   highlights:["فتح تطبيقات بالصوت والكتابة","ميكروفون مركزي","سجل وأدوات محلية"],
   status:"آخر مراجعة لم تجد ما يمنع البناء."},
  {name:"MyReels",cat:"apps",g:"g-rose",glyph:"R",label:"خزنة فيديو خاصة مشفرة",tag:"تطبيقات",state:"قيد الإصلاح",stateClass:"dev",
   what:"خزنة فيديو خاصة مشفرة على الجهاز، بواجهة عادية لا تلفت النظر وقفل يحمي المحتوى عند الإغلاق والخلفية.",
-  solves:"فيديوهات خاصة في معرض عام، بتشفير وقفل صارم وحذف صادق الرسائل.",
+  inside:"شبكة فيديو مشفرة خلف قفل وواجهة عادية لا تلفت النظر.",
   highlights:["تشفير على الجهاز","قفل تلقائي","واجهة متخفية"],
   status:"إصدار تالٍ قيد الإصلاح قبل الدمج."},
  {name:"My Diary",cat:"apps",g:"g-teal",glyph:"D",label:"مذكراتك ونسختك بيدك",tag:"تطبيقات",state:"قيد التطوير",stateClass:"dev",
   what:"تطبيق مذكرات مع نسخ احتياطي واستعادة عبر Google Drive، تُفحص فيه الملفات الكبيرة والاستعادة الحقيقية.",
-  solves:"نسخة احتياطية تنجح في الاختبار وتفشل عند أول ملف كبير، بفحص مسارات فعلية بأحجام حقيقية.",
+  inside:"مذكرات ونسخ احتياطي واستعادة مفحوصة بملفات حقيقية.",
   highlights:["مذكرات على الجهاز","نسخ احتياطي Drive","استعادة كاملة مفحوصة"],
   status:"مراجعة سلامة النسخ الاحتياطي ما زالت مفتوحة."},
  {name:"معلومة",cat:"content",g:"g-amber",glyph:"؟",label:"معلومة مدققة في خمسين ثانية",tag:"محتوى وترجمة",state:"سكربتات جاهزة",stateClass:"dev",
   what:"قناة يوتيوب لجمهور مصري: معلومة واحدة في كل فيديو قصير، تُدقق مصادرها وأرقامها قبل التسجيل.",
-  solves:"مبالغة المحتوى القصير وانتشار الرقم الخاطئ، بتدقيق قبل التسجيل وعناوين لا تعد بأكثر من الحقيقة.",
+  inside:"فيديو قصير واحد، معلومة مدققة وعنوان لا يبالغ.",
   highlights:["تدقيق مصادر قبل التسجيل","أرقام دقيقة بمصادرها","عناوين بلا مبالغة"],
   status:"11 سكربتًا جاهزًا للتسجيل وترتيب التسجيل لم يُحسم."},
  {name:"VoiceTut",cat:"voice",g:"g-violet",glyph:"V",label:"استنساخ صوت بحذر مخبري",tag:"صوت وذكاء اصطناعي",state:"خدمات خاصة",stateClass:"private",
   what:"عمل على استنساخ الصوت ونماذج كلام محلية وعلى Hugging Face، بتجارب موثقة بحدودها ونسخة دراسة معزولة.",
-  solves:"تجارب صوتية تخدع بلا توثيق، ودمج أوزان قد يفسد النسخة العاملة، بعزل وفحص كامل قبل كل خطوة.",
+  inside:"تجارب استنساخ صوت موثقة في نسخة دراسة معزولة.",
   highlights:["استنساخ صوت","نماذج محلية خفيفة","تجارب موثقة الحدود"],
   status:"خدمات خاصة على Hugging Face؛ لا رابط علني."}
 ];
+const row=(a,b,c="")=>`<div class="ui-row"><span>${a}</span><span class="pill ${c}">${b}</span></div>`;
+const scene=(title,body)=>`<div class="scene" aria-hidden="true"><div class="scene-bar"><i></i><i></i><i></i><b>${title}</b></div>${body}</div>`;
+const SCENES={
+ Tally:scene("من داخل Tally · نقطة البيع",`<div class="ui-grid"><div class="ui-cell t1">بيع</div><div class="ui-cell t2">مرتجع</div><div class="ui-cell t3">مخزون</div></div>${row("فاتورة اليوم","محفوظة دون اتصال","ok")}${row("النسخ الاحتياطي","آلي","ok")}`),
+ FoxNov:scene("من داخل FoxNov · القارئ",`<div class="reader"><b>فصل جديد</b><br>فقرات قصيرة مريحة، ومصطلحات ثابتة من قاموس موحد.</div>${row("المفضلة والتعليقات","حساب قارئ")}${row("التحميل دون اتصال","متاح","ok")}`),
+ "ترجمان":scene("من داخل ترجمان · الصوت",`<div class="wave">${[30,65,45,90,55,100,40,75,35,60].map(h=>`<i style="height:${h}%"></i>`).join("")}</div>${row("توليد كلام بالمصرية","VoiceTut")}${row("محرك النسخ","اختيار يدوي")}`),
+ "Sōd":scene("من داخل Sōd · غرفة الوكلاء",`<div class="chat"><span class="bubble a">المنسق: وزّعت المهام</span><span class="bubble b">وكيل: خلصت وبعته للمراجعة</span></div>${row("خزنة الحسابات","على حساباتك","ok")}`),
+ "مسلم":scene("من داخل مسلم · بوابات النشر",`${row("حقوق المحتوى","موثقة","ok")}${row("مراجعة عالم وتدقيق لغوي","قبل النشر")}${row("غير المراجَع","تنبيه واضح","no")}`),
+ Hakaya:scene("من داخل Hakaya · الحكايات",`<div class="chat"><span class="bubble a">حكاية جديدة تبدأ من هنا…</span><span class="bubble b">كمّل، أنا سامعك</span></div>${row("الإعدادات والدرج","RTL سليم","ok")}`),
+ "وكيل":scene("من داخل وكيل · الحدود",`${row("الوضع الافتراضي","قراءة فقط","ok")}${row("بنوك ودفع ومحافظ","محظورة","no")}${row("قبل أي فعل","تأكيد")}`),
+ "المساعد الشخصي":scene("من داخل المساعد · الميكروفون",`<div class="mic">🎙</div>${row("افتح التطبيق بصوتك","على الجهاز","ok")}`),
+ MyReels:scene("من داخل MyReels · الخزنة",`<div class="ui-grid"><div class="ui-cell t4">▶</div><div class="ui-cell t3">▶</div><div class="ui-cell t1">▶</div></div>${row("التشفير والقفل","مفعّل","ok")}`),
+ "My Diary":scene("من داخل My Diary · المذكرات",`${row("مذكرة اليوم","على الجهاز")}${row("نسخ Drive الاحتياطي","مفحوص","ok")}${row("الاستعادة","كاملة")}`),
+ "معلومة":scene("من داخل معلومة · الفيديو",`<div class="play">▶</div>${row("معلومة واحدة مدققة","نحو 50 ثانية")}`),
+ VoiceTut:scene("من داخل VoiceTut · المختبر",`<div class="wave">${[45,80,35,95,60,100,50,70,40,85].map(h=>`<i style="height:${h}%"></i>`).join("")}</div>${row("نسخة الدراسة","معزولة","ok")}${row("النتائج","موثقة الحدود")}`)
+};
 const grid=document.getElementById('grid'),count=document.getElementById('count'),empty=document.getElementById('empty'),q=document.getElementById('q');
 grid.innerHTML=PROJECTS.map(p=>`
- <article class="card reveal in" data-cat="${p.cat}" data-text="${(p.name+' '+p.what+' '+p.solves+' '+p.highlights.join(' ')).toLowerCase()}">
+ <article class="card reveal in" data-cat="${p.cat}" data-text="${(p.name+' '+p.what+' '+p.inside+' '+p.highlights.join(' ')).toLowerCase()}">
   <div class="art ${p.g}" data-glyph="${p.glyph}"><span class="art-label">${p.name}<small>${p.label}</small></span></div>
   <div class="meta"><span class="tag">${p.tag}</span><span class="tag ${p.stateClass}">${p.state}</span></div>
   <h3>${p.name}</h3>
   <p class="what">${p.what}</p>
-  <p class="solves"><b>بيحل إيه؟</b> ${p.solves}</p>
+  ${SCENES[p.name]||""}<p class="inside"><b>من جواه:</b> ${p.inside}</p>
   <ul class="highlights">${p.highlights.map(h=>`<li>${h}</li>`).join('')}</ul>
   <p class="status"><b>الحالة:</b> ${p.status}</p>
  </article>`).join('');
